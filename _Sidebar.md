@@ -1,9 +1,9 @@
 - [[Home]]
 
 - [[Frontend]]
-  - [[Frontend - Overview]]
-  - [[Frontend - Architecture]]
+  - [[Overview]]
+  - [[Architecture]]
 
 - [[Backend]]
-  - [[Backend - Overview]]
-  - [[Backend - APIs]]
+  - [[Overview]]
+  - [[APIs]]
