@@ -1,10 +1,15 @@
 - [[Home]]
 
 <details>
-<summary>Frontend</summary>
+<summary>[[Frontend]]</summary>
 
   - [[Overview]]
   - [[Architecture]]
+
+<summary>[[Backend]]</summary>
+
+  - [[Overview]]
+  - [[APIs]]
 
 </details>
 
