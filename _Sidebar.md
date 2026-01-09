@@ -8,7 +8,7 @@
    - [[Architecture]]
    </details>
 
-2. <details>
+1. <details>
    <summary>[[Backend]]</summary>
 
    - [[Overview]]
