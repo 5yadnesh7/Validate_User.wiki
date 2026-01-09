@@ -1,7 +1,9 @@
 <details>
 <summary>[[Frontend]]</summary>
+
   - [[Overview]]
   - [[Architecture]]
+
 </details>
 
 <details>
