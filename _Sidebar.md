@@ -1,5 +1,4 @@
 
-  <summary>[[Home]]</summary>
   <details>
     <summary>[[Frontend]]</summary>
 
