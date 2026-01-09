@@ -1,8 +1,7 @@
-## Backend
-- [[Backend Overview]]
-- [[Backend API]]
-- [[Backend Deployment]]
+# Project Documentation
 
-## Frontend
-- [[UI]]
-- [[State Management]]
+Welcome to the documentation hub.
+
+## Sections
+- [[Frontend]]
+- [[Backend]]
