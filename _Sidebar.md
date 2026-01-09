@@ -1,14 +1,14 @@
 <details>
 <summary>[[Home]]</summary>
 
-- <details>
+1. <details>
   <summary>[[Frontend]]</summary>
 
   - [[Overview]]
   - [[Architecture]]
   </details>
 
-- <details>
+1. <details>
   <summary>[[Backend]]</summary>
 
   - [[Overview]]
