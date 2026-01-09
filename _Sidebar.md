@@ -2,12 +2,9 @@
 
 <details>
 <summary>Frontend</summary>
+[[Overview]]
+[[Architecture]]
 
-### Overview
-Frontend stack, tooling, and flow.
-
-### Architecture
-Component tree, state management, routing.
 
 </details>
 
