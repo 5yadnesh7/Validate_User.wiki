@@ -1,5 +1,5 @@
 <details>
-<summary>Frontend</summary>
+<summary>[[Frontend]]</summary>
 
   - [[Overview]]
   - [[Architecture]]
