@@ -6,6 +6,8 @@
   - [[Overview]]
   - [[Architecture]]
 
+</details>
+<details>
 <summary>[[Backend]]</summary>
 
   - [[Overview]]
