@@ -1,6 +1,8 @@
 - [[Home]]
 
 <details>
+<summary>[[Home]]</summary>
+<details>
 <summary>[[Frontend]]</summary>
 
   - [[Overview]]
@@ -15,6 +17,7 @@
 
 </details>
 
+<details>
 - [[Frontend]]
   - [[Overview]]
   - [[Architecture]]
